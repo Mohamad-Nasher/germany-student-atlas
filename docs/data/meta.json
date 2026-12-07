@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T15:41:06+00:00",
+ "generated_at": "2026-12-07T15:37:46+00:00",
  "sample": false,
  "student_income_eur": 1203.74,
  "assumptions": {
@@ -24,7 +24,7 @@
   },
   "jobs_other": {
    "status": "live",
-   "detail": "Arbeitnow, 2846 postings scanned"
+   "detail": "Arbeitnow, 2814 postings scanned"
   },
   "sectors": {
    "status": "live",

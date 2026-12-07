@@ -1,6 +1,6 @@
 # Regression results
 
-Generated from `docs/data/cities.json` (2026-11-30T15:41:06+00:00).
+Generated from `docs/data/cities.json` (2026-12-07T15:37:46+00:00).
 
 ### Rent
 
